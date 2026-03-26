@@ -1,0 +1,14 @@
+Task ID,Storage Interval,Operator ID,Message Length (secs),Start Time,Stop Time,Threshold Method,Duration,Station Name,All Single Channels,Location (lat),Location (lon),Antenna,Polarization
+37042,15 secs,DESKTOP-5NOI69V,15,28-02-26 16:13,01-03-26 16:13,Noise Riding 10 dB,Fixed: 24 hours,AR7 KORAT ,Yes,14.784185,102.042398,Vertical Ref,Vertical
+,,,,,,,,,,,,,
+Band #,Start Frequency (MHz),Stop Frequency (MHz),Bandwidth (kHz),,,,,,,,,,
+1,816.5,816.5,5000,,,,,,,,,,
+2,821.5,821.5,5000,,,,,,,,,,
+3,861.5,861.5,5000,,,,,,,,,,
+4,866.5,866.5,5000,,,,,,,,,,
+,,,,,,,,,,,,,
+Channel No.,Frequency (MHz),Maximum Occupancy (%),Average Occupancy (%),Maximum Field Strength (dBuV/m),Average Field Strength (dBuV/m),,,,,,,,
+1,816.5,0,0,---,---,,,,,,,,
+2,821.5,0,0,---,---,,,,,,,,
+3,861.5,100,100,78,76,,,,,,,,
+4,866.5,0,0,---,---,,,,,,,,

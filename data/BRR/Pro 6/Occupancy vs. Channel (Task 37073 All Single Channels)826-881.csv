@@ -1,0 +1,19 @@
+sep=^
+Task ID^Storage Interval^Operator ID^Message Length (secs)^Start Time^Stop Time^Threshold Method^Duration^Station Name^All Single Channels^Location (lat)^Location (lon)^Antenna^Polarization
+37073^15 secs^DESKTOP-5NOI69V^15^18-02-2026 04:28:49 PM^19-02-2026 04:29:17 PM^Noise Riding 10 dB^Fixed: 24 hours^Buriram^Yes^15.008203^103.115728^Vertical Ref^Vertical
+
+Band #^Start Frequency (MHz)^Stop Frequency (MHz)^Bandwidth (kHz)
+1^826.500000^826.500000^600.00000
+2^831.500000^831.500000^600.00000
+3^836.500000^836.500000^600.00000
+4^871.500000^871.500000^600.00000
+5^876.500000^876.500000^600.00000
+6^881.500000^881.500000^600.00000
+
+Channel No.^Frequency (MHz)^Maximum Occupancy (%)^Average Occupancy (%)^Maximum Field Strength (dBuV/m)^Average Field Strength (dBuV/m)
+1^826.500000^50^0^69^67
+2^831.500000^0^0^---^---
+3^836.500000^0^0^---^---
+4^871.500000^0^0^---^---
+5^876.500000^0^0^---^---
+6^881.500000^0^0^---^---

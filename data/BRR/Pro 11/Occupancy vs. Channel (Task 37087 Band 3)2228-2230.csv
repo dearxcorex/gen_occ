@@ -1,0 +1,14 @@
+Task ID,Storage Interval,Operator ID,Message Length (secs),Start Time,Stop Time,Threshold Method,Duration,Station Name,All Single Channels,Location (lat),Location (lon),Antenna,Polarization
+37087,15 secs,DESKTOP-5NOI69V,15,19-02-26 16:28,20-02-26 16:28,Noise Riding 10 dB,Fixed: 24 hours,Buriram,No,15.008197,103.115737,Vertical Ref,Vertical
+,,,,,,,,,,,,,
+Band #,Start Frequency (MHz),Stop Frequency (MHz),Bandwidth (kHz),,,,,,,,,,
+3,2228.5,2230,250,,,,,,,,,,
+,,,,,,,,,,,,,
+Channel No.,Frequency (MHz),Maximum Occupancy (%),Average Occupancy (%),Maximum Field Strength (dBuV/m),Average Field Strength (dBuV/m),,,,,,,,
+1,2228.5,0,0,---,---,,,,,,,,
+2,2228.75,0,0,---,---,,,,,,,,
+3,2229,0,0,---,---,,,,,,,,
+4,2229.25,0,0,---,---,,,,,,,,
+5,2229.5,0,0,---,---,,,,,,,,
+6,2229.75,0,0,---,---,,,,,,,,
+7,2230,0,0,---,---,,,,,,,,

@@ -1,0 +1,15 @@
+sep=^
+Task ID^Storage Interval^Operator ID^Message Length (secs)^Start Time^Stop Time^Threshold Method^Duration^Station Name^All Single Channels^Location (lat)^Location (lon)^Antenna^Polarization
+37120^1 hours^DESKTOP-5NOI69V^15^26-02-2026 12:30:00 PM^27-02-2026 12:30:02 PM^Noise Riding 10 dB^Fixed: 24 hours^Chaiyaphum^No^15.788712^102.028197^Vertical Ref^Vertical
+
+Band #^Start Frequency (MHz)^Stop Frequency (MHz)^Bandwidth (kHz)
+3^2228.500000^2230.000000^250.00000
+
+Channel No.^Frequency (MHz)^Maximum Occupancy (%)^Average Occupancy (%)^Maximum Field Strength (dBuV/m)^Average Field Strength (dBuV/m)
+1^2228.500000^0^0^---^---
+2^2228.750000^0^0^---^---
+3^2229.000000^0^0^---^---
+4^2229.250000^0^0^---^---
+5^2229.500000^0^0^---^---
+6^2229.750000^0^0^---^---
+7^2230.000000^0^0^---^---
